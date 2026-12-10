@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4EBDD">
+  <meta name="description" content="A little listening corner with three original instrumental demo loops.">
+  <title>One More Side</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <div class="masthead">
+      <span><img src="assets/icon.svg" width="24" height="24" alt=""> THE LISTENING CORNER</span>
+      <span>33⅓ RPM <i aria-hidden="true">✦</i></span>
+    </div>
+    <header class="hero">
+      <h1>One More <em>Side</em></h1>
+      <p>Pick a record.<br> Stay for a song.</p>
+      <svg class="hero-doodle" viewBox="0 0 114 108" aria-hidden="true">
+        <path d="M57 52C16 59 19 29 39 33C9 8 40-2 53 28C54-8 82 1 70 32C105 10 114 40 77 45C108 59 82 79 67 56C66 75 63 91 49 103M60 78Q41 66 37 73Q44 88 57 87M63 78Q76 67 86 73Q74 85 63 82"/>
+        <circle cx="60" cy="43" r="8"/><path d="M7 53l1 15m-7-8 14 1m84 18 1 17m-9-8 17 1"/>
+      </svg>
+    </header>
+
+    <div class="listening">
+      <section class="player" aria-labelledby="player-heading">
+        <h2 id="player-heading" class="section-label"><span>THE TURNTABLE</span><span>STEREO / HI-FI</span></h2>
+        <div class="deck" aria-hidden="true">
+          <div class="platter">
+            <div id="record-change">
+              <div id="record" class="record">
+                <div class="label"><span>ONE MORE SIDE</span><span>33⅓</span></div>
+              </div>
+            </div>
+            <div class="spindle"></div>
+          </div>
+          <div class="arm-base"></div>
+          <div id="arm" class="arm">
+            <svg viewBox="0 0 72 230"><path d="M52 12 L52 139 Q52 155 44 167 L23 198" fill="none" stroke="#24211f" stroke-width="12"/><path d="M52 12 L52 139 Q52 155 44 167 L23 198" fill="none" stroke="#e8dabe" stroke-width="7"/><path d="M21 186l15 10-17 26-15-9z" fill="#e1aa52" stroke="#24211f" stroke-width="2"/><circle cx="52" cy="13" r="15" fill="#ded0b8" stroke="#24211f" stroke-width="3"/><circle cx="52" cy="13" r="6" fill="#5c564e"/></svg>
+          </div>
+          <div class="deck-mark"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="deck-switch">33 <b>•</b> 45</div>
+          <div class="deck-stamp"><span>✳</span><br>ONE MORE<br>SIDE</div>
+        </div>
+        <div class="controls">
+          <div class="playing">
+            <div>
+              <p class="eyebrow">ON THE PLATTER</p>
+              <h3 id="title">Golden Hour</h3>
+              <p id="artist">Original instrumental demo loop</p>
+            </div>
+            <div class="transport" aria-label="Playback controls">
+              <button id="previous" type="button" class="skip" aria-label="Previous record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2v14H5zm14 0v14L8 12z"/></svg></button>
+              <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-symbol" d="M8 4v16l12-8z"/></svg></button>
+              <button id="next" type="button" class="skip" aria-label="Next record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 5h2v14h-2zM5 5l11 7-11 7z"/></svg></button>
+            </div>
+          </div>
+          <div class="timeline">
+            <span id="elapsed">0:00</span>
+            <input id="seek" type="range" min="0" max="1" step="0.01" value="0" aria-label="Playback position" disabled>
+            <span id="duration">–:––</span>
+          </div>
+          <div class="control-foot">
+            <p id="status" role="status">Ready when you are.</p>
+            <div class="volume"><label for="volume">Volume</label><input id="volume" type="range" min="0" max="100" value="75"></div>
+          </div>
+        </div>
+        <audio id="audio" preload="metadata"></audio>
+      </section>
+
+      <section class="collection" aria-labelledby="collection-heading">
+        <h2 id="collection-heading">The record crate <span aria-hidden="true">✴</span></h2>
+        <p class="collection-intro">Three sides for three different moods.</p>
+        <div id="sleeves"></div>
+        <noscript>Enable JavaScript to use the turntable and record crate.</noscript>
+        <p class="margin-note" aria-hidden="true"><svg viewBox="0 0 55 25"><path d="M52 21Q24 32 5 7m0 0 2 14M5 7l14 2"/></svg> something for every kind of evening</p>
+      </section>
+    </div>
+
+    <footer>
+      <details>
+        <summary>About this project</summary>
+        <p>One More Side is a personal listening corner made for an introductory web design course. Pick a sleeve and press play to hear one of three original instrumental demos.</p>
+        <p>The student supplied the concept and visual direction. OpenAI Codex assisted with the website code, illustrations, synthesized demo audio, checks, and documentation. The artwork and audio were made for this project.</p>
+      </details>
+      <span class="footer-mark">ONE MORE SIDE <i aria-hidden="true">✦</i></span>
+    </footer>
+  </main>
+</body>
+</html>
